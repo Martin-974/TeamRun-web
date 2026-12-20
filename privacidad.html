@@ -13,13 +13,15 @@
   h2 { font-size: 20px; margin: 32px 0 8px; }
   p, li { margin: 0 0 10px; }
   .fecha { color: var(--suave); margin-bottom: 28px; }
+  .idioma { font-size: .85em; text-align: right; margin-bottom: 8px; }
   a { color: var(--acento); }
 </style>
 </head>
 <body>
 <main>
+  <p class="idioma"><a href="privacy.html" hreflang="en">English</a></p>
   <h1>Política de privacidad</h1>
-  <p class="fecha">App «TeamRun» para iPhone · Vigente desde el 5 de diciembre de 2026</p>
+  <p class="fecha">App «TeamRun» para iPhone · Vigente desde el 20 de diciembre de 2026</p>
 
   <h2>Resumen</h2>
   <p>TeamRun te muestra tus datos de entrenamiento de Apple Salud y te ayuda a seguir el plan de tu equipo. Tus datos son tuyos: se procesan en tu iPhone y no salen de él, salvo lo que tú decidas publicar en la función opcional «Comunidad» (ver más abajo). No los vendemos y no los usamos para publicidad.</p>
@@ -29,11 +31,12 @@
     <li><b>Apple Salud (HealthKit):</b> entrenamientos, sueño, frecuencia cardíaca en reposo, HRV y pasos, solo los tipos que autorices. Se leen y se procesan en tu dispositivo. La app no escribe en Apple Salud.</li>
     <li><b>Ubicación de los recorridos:</b> las rutas de tus entrenamientos se usan solo para dibujar el mapa y el video 3D en tu dispositivo.</li>
     <li><b>Planes desde fotos:</b> el texto de las fotos se reconoce en tu dispositivo con Vision, el reconocimiento de texto de Apple.</li>
+    <li><b>Garmin Connect (opcional, cuando esté activa):</b> actividades y datos de salud que autorices en Garmin; ver «Garmin Connect (opcional)».</li>
     <li><b>Lo que tú ingresas:</b> el plan semanal de tu equipo.</li>
   </ul>
 
   <h2>Dónde se guardan</h2>
-  <p>Todo se guarda en tu iPhone. Solo si usas Comunidad, lo que publiques se guarda además en nuestro servidor (ver «Comunidad (opcional)»). Fuera de eso, y salvo que uses «Leer plan con IA» (ver más abajo), no recibimos tus datos de salud, de ubicación ni tus planes.</p>
+  <p>Todo se guarda en tu iPhone. Solo si usas Comunidad, lo que publiques se guarda además en nuestro servidor (ver «Comunidad (opcional)»), y si conectas Garmin, sus datos pasan temporalmente por nuestro servidor (ver «Garmin Connect (opcional)»). Fuera de eso, y salvo que uses «Leer plan con IA» (ver más abajo), no recibimos tus datos de salud, de ubicación ni tus planes.</p>
 
   <h2>Mapas (Mapbox)</h2>
   <p>Los mapas se obtienen de Mapbox (Mapbox Inc.), cuyo SDK está incluido en la app. Al cargar un mapa, Mapbox recibe las zonas del mapa solicitadas y tu dirección IP. Además, el SDK de Mapbox puede enviar a Mapbox telemetría anónima de uso y diagnóstico (por ejemplo, un identificador anónimo de instalación, el modelo de dispositivo y la versión del sistema, y una ubicación aproximada asociada al uso del mapa). Mapbox declara que estos datos no se vinculan a tu identidad ni se usan para rastrearte entre apps o sitios; los usa para prestar y mejorar el servicio de mapas.</p>
@@ -59,20 +62,45 @@
   <h2>Leer plan con IA (Premium)</h2>
   <p>Si usas «Leer plan con IA» (función Premium), la foto o el texto del plan que elijas se envía al servidor de TeamRun y, desde allí, a Anthropic (Claude) solo para interpretarlo y devolverte los entrenamientos. El servidor no guarda la foto ni el texto después de responder, y Anthropic no usa los datos de su API para entrenar sus modelos por defecto. Para verificar tu suscripción, la app envía además el comprobante firmado de Apple de tu suscripción (sin tu nombre ni tu cuenta de Apple), y el servidor guarda solo un contador de lecturas asociado a ese identificador de suscripción. Si prefieres que nada salga de tu iPhone, usa «Leer sin IA», que reconoce el texto en tu teléfono. Política de privacidad de Anthropic: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
 
-  <h2>Garmin (cuando esté disponible)</h2>
-  <p>En el futuro podría ofrecerse la conexión con Garmin. Solo se activaría si tú la autorizas, y esta política se actualizaría antes.</p>
+  <h2>Garmin Connect (opcional)</h2>
+  <p>TeamRun podrá conectarse con tu cuenta de Garmin Connect mediante el programa oficial de desarrolladores de Garmin. La conexión es opcional, solo ocurre si la autorizas con tu cuenta de Garmin y no está activa en la versión actual de la app: se activará en una actualización posterior. Si no conectas Garmin, nada de esta sección se aplica.</p>
+  <p><b>Qué datos de Garmin se reciben:</b> solo los tipos que autorices en Garmin: actividades (por ejemplo carreras, con vueltas y muestras), resúmenes diarios de salud, sueño, estrés, Body Battery y frecuencia cardíaca, y el estado de tus permisos. También recibimos un identificador de usuario de Garmin propio de nuestra app. No recibimos tu contraseña de Garmin.</p>
+  <p><b>Cómo se usan:</b> únicamente para mostrarte tus entrenamientos y tu recuperación en TeamRun, y compararlos con el plan de tu equipo; y, cuando tú lo pidas, para enviar a tu reloj Garmin los entrenamientos que planifiques en la app. No se usan para publicidad, perfiles comerciales ni analítica, y no se venden ni se comparten con nadie para otros fines.</p>
+  <p><b>Cómo viajan y cuánto tiempo se guardan:</b> Garmin envía los datos a un servidor de MultiApps alojado en Cloudflare (Workers y Durable Objects), donde se guardan cifrados. Tu iPhone los descarga y, al entregarlos, el servidor los borra. Lo que no se alcance a descargar se borra automáticamente a los 30 días como máximo. Los tokens de acceso a Garmin se guardan cifrados solo en el servidor (nunca en el teléfono) y se borran cuando te desconectas. Una vez en tu iPhone, los datos de Garmin quedan en el dispositivo, igual que el resto de tus datos.</p>
+  <p><b>Quién más los procesa:</b></p>
+  <ul>
+    <li><b>Cloudflare:</b> aloja el servidor que recibe y guarda temporalmente los datos de Garmin.</li>
+    <li><b>Apple (Apple Intelligence, modelos en el dispositivo):</b> el asistente de preguntas de la app usa los modelos de Apple que se ejecutan dentro de tu iPhone; los datos no salen de él.</li>
+    <li><b>Anthropic (Claude):</b> no recibe datos de Garmin. En esta versión solo recibe lo que tú envías con «Leer plan con IA» (ver arriba).</li>
+    <li><b>Garmin:</b> es el origen de los datos y tiene su propio aviso de privacidad: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</li>
+  </ul>
+  <p>Los datos de Garmin se muestran con la atribución «Garmin» correspondiente.</p>
+
+  <h2>Transparencia sobre inteligencia artificial y datos de Garmin</h2>
+  <p>Hoy tus datos de Garmin no se envían a ningún servicio de inteligencia artificial de terceros: las respuestas del asistente se generan en tu iPhone con los modelos de Apple. Si en el futuro una función enviara datos de Garmin a un servicio de IA externo, solo lo haría con tu consentimiento explícito, pedido antes en la app, y podrías retirarlo cuando quieras (en Ajustes de la app o desconectando Garmin). Esos datos no se usarían para entrenar modelos de IA.</p>
+
+  <h2>Tus derechos sobre los datos de Garmin</h2>
+  <ul>
+    <li><b>Acceder:</b> los datos de Garmin que usa la app están en tu iPhone. Si quieres saber qué hay en el servidor en un momento dado, escríbenos.</li>
+    <li><b>Corregir:</b> los datos los origina Garmin; corrígelos en Garmin Connect y se reflejarán en nuevas descargas. Para rectificar algo guardado por nosotros, escríbenos.</li>
+    <li><b>Borrar:</b> al usar «Desconectar Garmin» en la app, o al revocar el acceso de TeamRun en tu cuenta de Garmin, se borran tus tokens y todos tus datos en el servidor; Garmin también nos avisa del desregistro. También puedes pedir el borrado por correo.</li>
+    <li><b>Exportar:</b> pídenos por correo una copia de lo que tengamos guardado de ti; en el servidor solo hay datos temporales (máximo 30 días).</li>
+    <li><b>Retirar el consentimiento:</b> en cualquier momento, desconectando Garmin en la app o desde tu cuenta de Garmin Connect. Retirarlo no afecta lo ya mostrado en tu iPhone, que puedes borrar eliminando la app.</li>
+  </ul>
 
   <h2>Con quién se comparten</h2>
   <ul>
     <li><b>Mapbox:</b> solo lo descrito en «Mapas (Mapbox)» arriba: solicitudes de mapa, dirección IP y telemetría anónima del SDK.</li>
-    <li><b>Cloudflare:</b> aloja el servidor de Comunidad, solo si usas esa función.</li>
+    <li><b>Cloudflare:</b> aloja el servidor de Comunidad y el de la conexión con Garmin, solo si usas esas funciones.</li>
     <li><b>Apple:</b> para el inicio de sesión con Apple.</li>
-    <li><b>Anthropic (Claude):</b> solo si usas «Leer plan con IA», para interpretar el plan que envíes.</li>
+    <li><b>Anthropic (Claude):</b> solo si usas «Leer plan con IA», para interpretar el plan que envíes. No recibe datos de Garmin.</li>
+    <li><b>Garmin:</b> solo si conectas tu cuenta; ver «Garmin Connect (opcional)».</li>
+    <li><b>Apple (Apple Intelligence):</b> el asistente usa modelos de Apple dentro de tu iPhone; los datos no salen de él.</li>
   </ul>
   <p>No usamos herramientas de analítica ni de publicidad, ni vendemos tus datos. Ver también los <a href="terminos.html">Términos de uso</a>.</p>
 
   <h2>Borrar y revocar permisos</h2>
-  <p>Si eliminas la app, se borran todos sus datos del iPhone; si usaste Comunidad, elimina antes tu cuenta desde la app para borrar también lo guardado en el servidor, o pídenoslo por correo. Puedes revocar el acceso a Apple Salud en cualquier momento en Ajustes &rarr; Salud &rarr; Acceso a datos y dispositivos &rarr; TeamRun. También puedes escribir a <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</p>
+  <p>Si eliminas la app, se borran todos sus datos del iPhone (si conectaste Garmin, desconéctalo antes para borrar también lo guardado en el servidor, o pídenoslo por correo); si usaste Comunidad, elimina antes tu cuenta desde la app para borrar también lo guardado en el servidor, o pídenoslo por correo. Puedes revocar el acceso a Apple Salud en cualquier momento en Ajustes &rarr; Salud &rarr; Acceso a datos y dispositivos &rarr; TeamRun. También puedes escribir a <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</p>
 
   <h2>No es un dispositivo médico</h2>
   <p>TeamRun es una herramienta de entrenamiento. No diagnostica ni trata enfermedades. Consulta a un profesional de la salud ante cualquier duda.</p>
