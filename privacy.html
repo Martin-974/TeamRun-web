@@ -19,97 +19,156 @@
 </head>
 <body>
 <main>
-  <p class="idioma"><a href="privacidad.html" hreflang="es">Español</a></p>
+  <p class="idioma"><a href="privacidad.html" hreflang="es">Español</a> · <b>English</b> · <a href="privacidade.html" hreflang="pt-BR">Português</a></p>
   <h1>Privacy Policy</h1>
-  <p class="fecha">“TeamRun” app for iPhone · Effective December 20, 2026</p>
+  <p class="fecha">“TeamRun” app for iPhone · Effective December 27, 2026</p>
 
-  <h2>Summary</h2>
-  <p>TeamRun shows you your training data from Apple Health and helps you follow your team's plan. Your data is yours: it is processed on your iPhone and does not leave it, except for what you choose to publish in the optional “Community” feature (see below). We do not sell it and we do not use it for advertising.</p>
-
-  <h2>What data we use</h2>
+  <h2 id="resumen">Summary</h2>
   <ul>
-    <li><b>Apple Health (HealthKit):</b> workouts, sleep, resting heart rate, HRV and steps, only the types you authorize. They are read and processed on your device. The app does not write to Apple Health.</li>
-    <li><b>Route location:</b> the routes of your workouts are used only to draw the map and the 3D video on your device.</li>
-    <li><b>Plans from photos:</b> the text in photos is recognized on your device with Vision, Apple's text recognition.</li>
-    <li><b>Garmin Connect (optional):</b> activities and health data that you authorize in Garmin; see “Garmin Connect (optional)”.</li>
-    <li><b>What you enter:</b> your team's weekly plan.</li>
+    <li>Your Apple Health data is read and processed on your iPhone. It only leaves if you post a workout, share it with your coach or allow it to be used with artificial intelligence.</li>
+    <li>Community is optional. What you post or write in chat is stored on our server. We do not receive your email address, and chat is not end-to-end encrypted.</li>
+    <li>What your coach can see is off by default: you decide, team by team.</li>
+    <li>The artificial intelligence is Claude, by Anthropic. Your Garmin data only reaches it with your express consent and is not used to train AI.</li>
+    <li>Garmin is optional: its data passes encrypted through our server and is deleted once it reaches your iPhone (or after 30 days).</li>
+    <li>There is no advertising, tracking, analytics of our own or sale of data. Mapbox maps send telemetry that is on by default, and you can turn it off.</li>
+    <li>You can delete your account from the app. For any question, write to <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</li>
   </ul>
 
-  <h2>Where it is stored</h2>
-  <p>Everything is stored on your iPhone. Only if you use Community, what you publish is also stored on our server (see “Community (optional)”), and if you connect Garmin, its data passes temporarily through our server (see “Garmin Connect (optional)”). Other than that, and unless you use “Read plan with AI” (see below), we do not receive your health data, your location data or your plans.</p>
+  <h2 id="responsable">Who is responsible</h2>
+  <p>MultiApps is the controller of your data in the TeamRun app. Contact: <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</p>
 
-  <h2>Maps (Mapbox)</h2>
-  <p>Maps are provided by Mapbox (Mapbox Inc.), whose SDK is included in the app. When a map loads, Mapbox receives the requested map areas and your IP address. In addition, the Mapbox SDK may send Mapbox anonymous usage and diagnostic telemetry (for example, an anonymous installation identifier, the device model and system version, and an approximate location associated with map usage). Mapbox states that this data is not linked to your identity or used to track you across apps or sites; it uses it to provide and improve the map service.</p>
-  <p>TeamRun does not receive that telemetry or combine it with your data. The route of your workouts is only drawn on the map on your iPhone; it is not sent to Mapbox as activity data. More information and your options: <a href="https://www.mapbox.com/legal/privacy">https://www.mapbox.com/legal/privacy</a>.</p>
-
-  <h2>Community (optional)</h2>
-  <p>Community is a free social feature. If you do not sign in, nothing in this section applies and nothing is sent.</p>
-  <p><b>What data is sent to the server:</b></p>
+  <h2 id="iphone">What stays on your iPhone</h2>
   <ul>
-    <li><b>Sign in with Apple:</b> an Apple identifier specific to the app and, only the first time, the name you choose to share. Your email address is not stored.</li>
-    <li><b>Profile:</b> your name and, if you enter it, your city.</li>
-    <li><b>Teams and follows:</b> the teams you create or join (with their code), who you follow and follow requests.</li>
-    <li><b>Workouts you publish:</b> type, name, date and time, distance, duration, pace, elevation gain, average heart rate and the route. For the route, the app hides the start and the end (about 200 m) before sending it. Per-sample heart rate and the full route are not sent.</li>
-    <li><b>Interactions:</b> likes, comments, reports and blocks.</li>
-  </ul>
-  <p><b>When it is sent:</b> a workout is only published when you decide. If you turn on “automatically post” (it comes turned off), your new workouts will be published; you can turn it off whenever you want. Apple Health data only leaves the phone for what you publish in Community.</p>
-  <p><b>What for:</b> only to provide the feature: showing your profile and your posts, forming teams, managing followers, likes and comments, and moderating content (reports and blocks).</p>
-  <p><b>Who sees it:</b> your posts are seen only by your approved followers (every follow requires your approval) and by the members of your teams. Your name and city may appear in user search and in follow requests. Reports are reviewed by the MultiApps team.</p>
-  <p><b>Where it is stored:</b> on a MultiApps-owned server that runs on Cloudflare (Workers and D1 database).</p>
-  <p><b>How long:</b> until you delete it or delete your account. You can delete individual posts and comments, and delete your Community account from the app, which deletes all your content: workouts, likes, comments, follows, teams, sessions and reports you made.</p>
-  <p><b>Use:</b> this data is not sold or used for advertising.</p>
-
-  <h2>Read plan with AI (Premium)</h2>
-  <p>If you use “Read plan with AI” (a Premium feature), the photo or text of the plan you choose is sent to the TeamRun server and, from there, to Anthropic (Claude) only to interpret it and return the workouts to you. The server does not store the photo or the text after responding, and Anthropic does not use its API data to train its models by default. To verify your subscription, the app also sends the signed Apple receipt of your subscription (without your name or your Apple account), and the server stores only a read counter associated with that subscription identifier. If you prefer that nothing leave your iPhone, use “Read without AI”, which recognizes the text on your phone. Anthropic's privacy policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
-
-  <h2>Garmin Connect (optional)</h2>
-  <p>TeamRun connects to your Garmin Connect account through Garmin's official developer program. The connection is optional and only happens if you authorize it with your Garmin account, from the app's Settings. If you do not connect Garmin, nothing in this section applies.</p>
-  <p><b>What Garmin data is received:</b> only the types you authorize in Garmin: activities (for example runs, with laps and samples, those edited manually in Garmin Connect and those detected automatically by Move IQ), daily and interval health summaries, sleep, stress and Body Battery, heart rate and heart rate variability (HRV), metrics such as VO2 max, blood oxygen, respiration, skin temperature, body composition, blood pressure, hydration and nutrition, and the status of your permissions. Some of these types are not yet shown in the app: they are stored on your iPhone for future features and handled like the rest. We also receive a Garmin user identifier specific to our app. We do not receive your Garmin password.</p>
-  <p><b>How it is used:</b> solely to show you your workouts and your recovery in TeamRun, and compare them with your team's plan; and, once the feature is available and you ask, to send to your Garmin watch the workouts you plan in the app. It is not used for advertising, commercial profiling or analytics, and it is not sold or shared with anyone for other purposes.</p>
-  <p><b>How it travels and how long it is kept:</b> Garmin sends the data to a MultiApps server hosted on Cloudflare (Workers and Durable Objects), where it is stored encrypted. Your iPhone downloads it and, once delivered, the server deletes it. Anything that is not downloaded in time is automatically deleted after 30 days at most. Garmin access tokens are stored encrypted only on the server (never on the phone) and are deleted when you disconnect. Once on your iPhone, Garmin data stays on the device, like the rest of your data.</p>
-  <p><b>Who else processes it:</b></p>
-  <ul>
-    <li><b>Cloudflare:</b> hosts the server that receives and temporarily stores Garmin data.</li>
-    <li><b>Apple (Apple Intelligence, on-device models):</b> the app's question assistant uses Apple models that run inside your iPhone; the data does not leave it.</li>
-    <li><b>Anthropic (Claude):</b> does not receive Garmin data. In this version it only receives what you send with “Read plan with AI” (see above).</li>
-    <li><b>Garmin:</b> is the source of the data and has its own privacy notice: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</li>
-  </ul>
-  <p>Garmin data is displayed with the corresponding “Garmin” attribution.</p>
-
-  <h2>Transparency about artificial intelligence and Garmin data</h2>
-  <p>Today your Garmin data is not sent to any third-party artificial intelligence service: the assistant's answers are generated on your iPhone with Apple's models. If in the future a feature were to send Garmin data to an external AI service, it would only do so with your explicit consent, requested beforehand in the app, and you could withdraw it whenever you want (in the app's Settings or by disconnecting Garmin). That data would not be used to train AI models.</p>
-
-  <h2>Your rights over Garmin data</h2>
-  <ul>
-    <li><b>Access:</b> the Garmin data the app uses is on your iPhone. If you want to know what is on the server at a given time, write to us.</li>
-    <li><b>Correct:</b> the data originates from Garmin; correct it in Garmin Connect and it will be reflected in new downloads. To rectify something stored by us, write to us.</li>
-    <li><b>Delete:</b> when you use “Disconnect Garmin” in the app, or revoke TeamRun's access in your Garmin account, your tokens and all your data on the server are deleted; Garmin also notifies us of the deregistration. You can also request deletion by email.</li>
-    <li><b>Export:</b> ask us by email for a copy of what we have stored about you; the server only holds temporary data (30 days at most).</li>
-    <li><b>Withdraw consent:</b> at any time, by disconnecting Garmin in the app or from your Garmin Connect account. Disconnecting Garmin in the app deletes the Garmin data stored on your iPhone and on our server. If you withdraw it from Garmin Connect, we stop receiving data and delete what is stored on the server; what is on your iPhone is deleted the next time the app syncs.</li>
+    <li><b>Apple Health (read only):</b> workouts (with GPS routes and distances), steps, energy, exercise minutes, heart rate, resting heart rate, HRV, blood oxygen (SpO2), respiration, sleep, weight, body fat, BMI and lean mass, depending on what you authorize. TeamRun writes nothing to Apple Health.</li>
+    <li>The daily report, trends and recommendations are built from that data on your iPhone. Widget data is stored only on the phone.</li>
+    <li><b>Location:</b> the app does not ask for location permission. Routes come from your Apple Health or Garmin workouts.</li>
+    <li><b>Route video:</b> it is generated on your iPhone and only leaves if you share it. “Save video” asks for permission to add it to Photos.</li>
+    <li><b>Plan from a photo, without AI:</b> the text is recognized on your iPhone with Apple's Vision.</li>
+    <li><b>Garmin data:</b> it is kept for up to 90 days and is deleted when you disconnect Garmin.</li>
   </ul>
 
-  <h2>Who it is shared with</h2>
+  <h2 id="comunidad">Community (optional)</h2>
+  <p>If you do not sign in, no account is created.</p>
+  <p><b>Account:</b> you sign in with “Sign in with Apple”. Our server receives only the identifier Apple gives the app and the name you provide (40 characters at most). It does not receive or store your email address. For your session, the server stores only a hash of the access key, and the session lasts 180 days.</p>
+  <p><b>Profile:</b> name, initials, city (optional), photo (optional) and disciplines (running, trail, triathlon). Your name, initials, city and photo can be seen by any TeamRun user, for example when searching by name or in suggestions such as “from your team” or “followed by”.</p>
+  <p><b>Posted workouts:</b> you post them by hand. There is an option, “Automatically post my runs”, off by default, that posts only the day's runs. What is sent: name, type, start, duration, distance, pace, elevation gain, average heart rate, source (Apple or Garmin) and the route. The app offers to hide the first and last 200 m of the route; this is on by default and you can turn it off. The server stores what it receives.</p>
+  <p><b>Who sees them:</b> only you, the followers you have accepted and the members of your teams. Following you always requires you to accept the request; in practice, all accounts work as private.</p>
+  <p><b>Likes and comments:</b> comments are up to 500 characters and are shown with the author's name and photo.</p>
+
+  <h2 id="foto">Profile photo (optional)</h2>
+  <p>You pick the photo from your photo library. The app resizes it to 512×512 pixels and removes the metadata; the server removes EXIF, GPS and XMP data again. Before it is saved, it is sent to Anthropic (Claude) only to check that it is appropriate. The result of the check is not stored, and if the photo is not appropriate, it is not saved. The accepted photo is stored in our server's database (Cloudflare D1) and you can remove it at any time.</p>
+
+  <h2 id="chat">Chat</h2>
   <ul>
-    <li><b>Mapbox:</b> only what is described in “Maps (Mapbox)” above: map requests, IP address and anonymous SDK telemetry.</li>
-    <li><b>Cloudflare:</b> hosts the Community server and the Garmin connection server, only if you use those features.</li>
-    <li><b>Apple:</b> for Sign in with Apple.</li>
-    <li><b>Anthropic (Claude):</b> only if you use “Read plan with AI”, to interpret the plan you send. It does not receive Garmin data.</li>
-    <li><b>Garmin:</b> only if you connect your account; see “Garmin Connect (optional)”.</li>
-    <li><b>Apple (Apple Intelligence):</b> the assistant uses Apple models inside your iPhone; the data does not leave it.</li>
+    <li>There are team chats and direct chats. Direct chats are only possible between people on the same team or who follow each other. Blocking someone cuts off access.</li>
+    <li>Messages (up to 2,000 characters) are stored on our server <b>without end-to-end encryption</b>. They travel encrypted (HTTPS).</li>
+    <li>Someone who joins a team only sees messages from the moment they joined.</li>
+    <li>If you delete a message, it is no longer shown and its text is removed from the server.<!-- DEPENDE: F1 --></li>
+    <li>We also store which messages have been read and which conversations you have muted.</li>
+    <li>There is a profanity filter when sending, and you can report messages.</li>
   </ul>
-  <p>We do not use analytics or advertising tools, and we do not sell your data. See also the <a href="terms.html">Terms of Use</a>.</p>
 
-  <h2>Deleting and revoking permissions</h2>
-  <p>If you delete the app, all its data is deleted from the iPhone (if you connected Garmin, disconnect it first to also delete what is stored on the server, or ask us by email); if you used Community, delete your account from the app first to also delete what is stored on the server, or ask us by email. You can revoke access to Apple Health at any time in Settings &rarr; Health &rarr; Data Access &amp; Devices &rarr; TeamRun. You can also write to <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</p>
+  <h2 id="avisos">Notifications</h2>
+  <p>Only with your iPhone's permission. The server stores your device's notification identifier (up to 10 per account) and deletes it when you sign out, delete your account or Apple invalidates it. A message notification includes the name of the sender or the team and the first 100 characters of the message. Plan notifications say “X sent you: title” or “X completed: title”. They are delivered through Apple's notification service.</p>
 
-  <h2>Not a medical device</h2>
-  <p>TeamRun is a training tool. It does not diagnose or treat diseases. Consult a health professional if in doubt.</p>
+  <h2 id="coach">Coach mode</h2>
+  <p>Permissions are given team by team and person by person, and are <b>off by default</b>:</p>
+  <ul>
+    <li><b>“Share my workouts”:</b> your coach sees your activities (without the route), how you are completing the plans, your weekly load and your races, including your notes.</li>
+    <li><b>“Also share my health”</b> (requires the previous one): the app uploads a daily summary of the last 14 days, at most every 6 hours: sleep (minutes and score), HRV, resting heart rate, recovery and Body Battery. It may come from Apple Health or Garmin. Your coach sees it.</li>
+  </ul>
+  <p>The health summary is stored per person and is seen by the coach of each team where you have turned on health sharing. If you withdraw it in all teams, it is deleted. It is kept for 60 days at most.<!-- DEPENDE: F2 --></p>
+  <p>Plans your coach assigns to you are seen by the coach and you. They are deleted when they are removed, when you leave the team (you lose its plans) or when you delete your account. Your messages in the team chat remain after you leave.</p>
 
-  <h2>Minors</h2>
-  <p>The app is not directed at children under 16.</p>
+  <h2 id="carreras">Races and calendar</h2>
+  <p><b>“My races”:</b> name, date, discipline, distance, elevation, format, priority, main race, goal time and notes. You and your coach (if you share your workouts) see them.</p>
+  <p><b>Public calendar:</b> any user can suggest a race with its official website. Our server downloads that page (https only) and sends it, together with the suggested details, to Anthropic to verify that the event exists. It is published only if confirmed; otherwise it is left for manual review. Published races are seen by any user. If you delete your account, the suggestion remains with no author.</p>
 
-  <h2>Contact</h2>
+  <h2 id="ia">Artificial intelligence: transparency statement</h2>
+  <p>TeamRun uses Claude, an artificial intelligence model by Anthropic (Anthropic may answer with a fallback model). It has four uses:</p>
+  <ol>
+    <li><b>“Read plan with AI”:</b> the photos (up to 3) or the text of the plan that you upload are sent to Anthropic to bring it into the app. Our server stores neither the photo nor the text. Your purchase is verified with Apple's signed receipt. If you prefer that it not leave your iPhone, use “Read without AI”.</li>
+    <li><b>Your coach's AI plan</b> (requires the coach to have Premium):
+      <ul>
+        <li><b>Always sent:</b> the coach's goal and notes, the dates, your disciplines and your races (without your notes).</li>
+        <li><b>Only if you turn on “Allow my data to be used with AI”</b> (off by default, asks for confirmation and you can withdraw it instantly in Settings): your activities from 8 weeks (date without time, type, kilometers, minutes, pace, average heart rate and elevation gain; no name or route) and, if you also share your health, up to 21 days of your health summary.</li>
+        <li>Without that permission, nothing about your activities or your health is sent.</li>
+      </ul>
+      The draft is not stored until the coach assigns it to you.</li>
+    <li><b>Profile photo check</b> (see “Profile photo”).</li>
+    <li><b>Verification of races</b> suggested for the calendar (see “Races and calendar”).</li>
+  </ol>
+  <p><b>Garmin data and AI:</b> your Garmin data only reaches the artificial intelligence if you, as the athlete, give your express consent with “Allow my data to be used with AI”. You can withdraw it whenever you want in Settings. It is not used to train artificial intelligence models.</p>
+  <p><b>What we keep:</b> our server does not store or log the requests sent to the AI or its responses. It only counts the text units (tokens) used per day, without linking them to any user.</p>
+  <p><b>What we verified about Anthropic</b> (on its pages, as of December 27, 2026):</p>
+  <ul>
+    <li>With its commercial API, it does not train its models on this data (Commercial Terms, section B).</li>
+    <li>It deletes what it receives and what it answers within 30 days, except content flagged for violating its usage policy (up to 2 years) or where the law requires it (privacy.claude.com, article 7996866).</li>
+    <li>It acts as a data processor (its data processing addendum, DPA B.1).</li>
+  </ul>
+  <p>Anthropic's privacy policy: <a href="https://www.anthropic.com/legal/privacy">https://www.anthropic.com/legal/privacy</a>.</p>
+
+  <h2 id="garmin">Garmin Connect (optional)</h2>
+  <p>You connect your Garmin Connect account with Garmin's official authorization (OAuth). We receive the types of data that you authorize in Garmin.</p>
+  <ul>
+    <li>Garmin sends the data to our server (teamrun.multiapps.cl), where it is stored encrypted (AES-256-GCM) only until it is delivered to your iPhone. It is deleted once delivered, and anything pending is deleted after 30 days.</li>
+    <li>Garmin access keys are stored encrypted on the server, never on your iPhone. The iPhone keeps only a TeamRun session key in the Keychain.</li>
+    <li>On your iPhone, Garmin data is kept for up to 90 days.</li>
+    <li><b>What it is used for:</b> to show and compare it in the app. With your permissions, the health summary also goes to your coach and to the AI plan.</li>
+    <li>It is not used to train AI, and AI requests and responses are not stored.</li>
+    <li><b>Disconnecting:</b> deletes the data from the server and the iPhone and revokes access in Garmin.</li>
+    <li>Deleting your Community account also disconnects Garmin and deletes its data.<!-- DEPENDE: F3 --></li>
+  </ul>
+  <p>Garmin has its own privacy notice: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</p>
+
+  <h2 id="compras">Purchases</h2>
+  <p>Purchases are made through Apple (StoreKit 2). Apple's signed receipt is sent to our server only to verify the purchase for “Read plan with AI” and for the coach's AI plan. The server stores only the original transaction identifier, to count your usage quota.</p>
+
+  <h2 id="moderacion">Moderation</h2>
+  <p>You can report activities, comments, messages and users (with a reason of up to 300 characters) and block people. With 3 reports from different people, the content is hidden. MultiApps receives the reported content and the names by email in order to review it, and may delete content or suspend accounts.</p>
+
+  <h2 id="mapbox">Maps (Mapbox)</h2>
+  <p>Maps and the 3D route use Mapbox. Mapbox receives the map areas requested and your IP address.</p>
+  <p>The Mapbox component included in the app sends <b>usage and diagnostic telemetry that is on by default</b>. Mapbox declares it is not linked to you and involves no tracking, with an anonymous identifier and, if the app had location permission (TeamRun does not ask for it), your location.</p>
+  <p><b>How to turn it off:</b> on the map, tap the (i) button and choose “Mapbox Telemetry”.</p>
+  <p>More information: <a href="https://www.mapbox.com/legal/privacy">https://www.mapbox.com/legal/privacy</a>.</p>
+
+  <h2 id="proveedores">Providers and transfers</h2>
+  <ul>
+    <li><b>Cloudflare:</b> hosts our servers (Workers, D1 and Durable Objects). They have no fixed region, so they may be outside Chile.</li>
+    <li><b>Apple:</b> sign-in, notifications and purchases.</li>
+    <li><b>Anthropic</b> (USA): artificial intelligence, as described above.</li>
+    <li><b>Garmin</b> (USA): only if you connect your account.</li>
+    <li><b>Mapbox</b> (USA): maps and telemetry.</li>
+  </ul>
+  <p>We do not use analytics of our own, advertising, tracking or third-party crash reporting services, and we do not sell your data.</p>
+
+  <h2 id="conservacion">Retention and deletion</h2>
+  <ul>
+    <li><b>Posts, messages, plans and races:</b> until you delete them or delete your account.</li>
+    <li><b>Shared health summary:</b> 60 days at most.<!-- DEPENDE: F2 --></li>
+    <li><b>Garmin data:</b> on the server, until delivered or 30 days; on the iPhone, up to 90 days.</li>
+    <li><b>Sessions:</b> 180 days.</li>
+  </ul>
+  <p><b>How to delete your account:</b> in the app, go to your Community Profile and choose “Delete my Community account”. This deletes your activities, comments, likes, follows, health data, races, plans, conversations and messages (direct ones, for both parties), team memberships, blocks, sessions, notification identifiers and photo. It also disconnects Garmin and deletes its data.<!-- DEPENDE: F3 --></p>
+  <p><b>What remains:</b> races published in the calendar (with no author) and moderation emails already sent.</p>
+  <p><b>On your iPhone:</b> uninstalling the app deletes what is stored on the phone; it does not delete your Community account, so delete it from the app first. If you connected Garmin, disconnect it first. You can withdraw access to Apple Health in Settings &rarr; Health &rarr; Data Access &amp; Devices &rarr; TeamRun.</p>
+
+  <h2 id="derechos">Your rights</h2>
+  <p>In Chile, Law 21.719 (in force since December 1, 2026) gives you the right to access, rectify, delete, object to, port and block your data. To exercise these rights, write to <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>. You can also file a complaint with the Personal Data Protection Agency (Agencia de Protección de Datos Personales).</p>
+  <p>Health data is sensitive data: it is only processed with your express consent (the switches in the app).</p>
+  <p>If you live in another country, you have the rights your local law gives you (in Brazil, the LGPD).</p>
+
+  <h2 id="menores">Minors and health</h2>
+  <p>The app is not directed at children under 16. TeamRun is a training tool: it is not a medical device and does not diagnose or treat diseases. Consult a health professional if in doubt.</p>
+
+  <h2 id="cambios">Changes to this policy</h2>
+  <p>If we change this policy, we will publish the new version on this page with its date.</p>
+
+  <h2 id="contacto">Contact</h2>
   <p>Write to <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</p>
+
+  <p><a href="soporte.html">Support (in Spanish)</a> · <a href="terms.html">Terms of Use</a></p>
 </main>
 <footer style="max-width:680px;margin:0 auto;padding:0 16px 32px;font-size:.85em;opacity:.7">© 2026 MultiApps · <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a></footer>
 </body>
