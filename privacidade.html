@@ -28,7 +28,7 @@
     <li>Seus dados do Apple Saúde são lidos e processados no seu iPhone. Eles só saem se você publicar um treino, compartilhá-los com seu coach ou autorizar o uso com inteligência artificial.</li>
     <li>A Comunidade é opcional. O que você publica ou escreve no chat é armazenado no nosso servidor. Não recebemos seu e-mail, e o chat não tem criptografia de ponta a ponta.</li>
     <li>O que seu coach vê vem desativado por padrão: você decide, equipe por equipe.</li>
-    <li>A inteligência artificial é o Claude, da Anthropic. Seus dados do Garmin só chegam a ela com seu consentimento expresso e não são usados para treinar IA.</li>
+    <li>A inteligência artificial é o Claude, da Anthropic. O TeamRun só envia a ela seus dados do Garmin com seu consentimento expresso, e eles não são usados para treinar IA.</li>
     <li>O Garmin é opcional: os dados passam criptografados pelo nosso servidor e são apagados quando chegam ao seu iPhone (ou após 30 dias).</li>
     <li>Não há publicidade, rastreamento, análise própria nem venda de dados. Os mapas do Mapbox enviam telemetria ativada por padrão, e você pode desativá-la.</li>
     <li>Você pode excluir sua conta pelo app. Em caso de dúvida, escreva para <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>.</li>
@@ -45,6 +45,7 @@
     <li><b>Vídeo do percurso:</b> é gerado no seu iPhone e só sai se você compartilhar. «Salvar vídeo» pede permissão para adicioná-lo ao Fotos.</li>
     <li><b>Plano a partir de uma foto, sem IA:</b> o texto é reconhecido no seu iPhone com o Vision, da Apple.</li>
     <li><b>Dados do Garmin:</b> ficam armazenados por até 90 dias e são apagados quando você desconecta o Garmin.</li>
+    <li><b>Assistente de perguntas:</b> usa o Apple Intelligence, com modelos executados dentro do seu iPhone; os dados não saem dele.</li>
   </ul>
 
   <h2 id="comunidad">Comunidade (opcional)</h2>
@@ -90,7 +91,7 @@
     <li><b>«Ler plano com IA»:</b> as fotos (até 3) ou o texto do plano que você envia são mandados à Anthropic para passar o plano para o app. Nosso servidor não armazena a foto nem o texto. Sua compra é verificada com o comprovante assinado da Apple. Se você preferir que nada saia do seu iPhone, use «Ler sem IA».</li>
     <li><b>Plano com IA do seu coach</b> (exige Premium do coach):
       <ul>
-        <li><b>Sempre são enviados:</b> o objetivo e as observações do coach, as datas, suas modalidades e suas provas (sem as suas observações).</li>
+        <li><b>Sempre são enviados:</b> o objetivo e as observações do coach, as datas, suas modalidades e suas provas (sem as suas observações). As observações do coach são texto livre escrito pelo coach, e o app pede que ele não inclua dados de saúde do atleta.<!-- DEPENDE: F4 --></li>
         <li><b>Somente se você ativar «Permitir usar meus dados com IA»</b> (desativado por padrão, pede confirmação e pode ser retirado na hora em Ajustes): suas atividades de 8 semanas (data sem hora, tipo, quilômetros, minutos, ritmo, frequência cardíaca média e desnível; sem nome nem rota) e, se você também compartilhar sua saúde, até 21 dias do seu resumo de saúde.</li>
         <li>Sem essa permissão, nada das suas atividades nem da sua saúde é enviado.</li>
       </ul>
@@ -98,7 +99,7 @@
     <li><b>Verificação da foto de perfil</b> (veja «Foto de perfil»).</li>
     <li><b>Verificação de provas</b> sugeridas para o calendário (veja «Provas e calendário»).</li>
   </ol>
-  <p><b>Dados do Garmin e IA:</b> seus dados do Garmin só chegam à inteligência artificial se você, como atleta, der seu consentimento expresso com «Permitir usar meus dados com IA». Você pode retirá-lo quando quiser em Ajustes. Eles não são usados para treinar modelos de inteligência artificial.</p>
+  <p><b>Dados do Garmin e IA:</b> o TeamRun só envia seus dados do Garmin à inteligência artificial se você, como atleta, der seu consentimento expresso com «Permitir usar meus dados com IA». Você pode retirá-lo quando quiser em Ajustes. Eles não são usados para treinar modelos de inteligência artificial.</p>
   <p><b>O que guardamos:</b> nosso servidor não armazena nem registra as solicitações enviadas à IA nem as respostas. Ele apenas conta as unidades de texto (tokens) usadas por dia, sem associá-las a nenhum usuário.</p>
   <p><b>O que verificamos sobre a Anthropic</b> (nas páginas dela, em 27 de dezembro de 2026):</p>
   <ul>
@@ -110,6 +111,7 @@
 
   <h2 id="garmin">Garmin Connect (opcional)</h2>
   <p>Você conecta sua conta do Garmin Connect com a autorização oficial do Garmin (OAuth). Recebemos os tipos de dados que você autorizar no Garmin.</p>
+  <p><b>Quais dados do Garmin são recebidos:</b> somente os tipos que você autorizar no Garmin: atividades (por exemplo corridas, com voltas e amostras, as editadas manualmente no Garmin Connect e as detectadas automaticamente pelo Move IQ), resumos de saúde diários e por intervalos, sono, estresse e Body Battery, frequência cardíaca e sua variabilidade (VFC), passos e calorias, métricas como o VO2 máx., oxigênio no sangue, respiração, temperatura da pele, composição corporal, pressão arterial, hidratação e nutrição, e o estado das suas permissões. Alguns desses tipos ainda não aparecem no app: ficam armazenados no seu iPhone para funções futuras e são tratados como os demais. Também recebemos um identificador de usuário do Garmin próprio do nosso app. Não recebemos sua senha do Garmin.</p>
   <ul>
     <li>O Garmin envia os dados ao nosso servidor (teamrun.multiapps.cl), onde ficam armazenados criptografados (AES-256-GCM) somente até serem entregues ao seu iPhone. São apagados na entrega, e os pendentes, após 30 dias.</li>
     <li>As chaves de acesso ao Garmin ficam criptografadas no servidor, nunca no seu iPhone. O iPhone guarda apenas uma chave de sessão do TeamRun no Chaveiro.</li>
@@ -117,6 +119,7 @@
     <li><b>Para que são usados:</b> para mostrá-los e compará-los no app. Com as suas permissões, o resumo de saúde também vai para o seu coach e para o plano com IA.</li>
     <li>Não são usados para treinar IA, e as solicitações e respostas da IA não são armazenadas.</li>
     <li><b>Desconectar:</b> apaga os dados do servidor e do iPhone e revoga o acesso no Garmin.</li>
+    <li><b>Revogar pelo Garmin:</b> se você remover o acesso do TeamRun na sua conta do Garmin, o Garmin nos avisa e o servidor apaga suas chaves de acesso e todos os seus dados do Garmin. No seu iPhone, eles são apagados na sincronização seguinte.</li>
     <li>Ao excluir sua conta da Comunidade, o Garmin também é desconectado e os dados dele são apagados.<!-- DEPENDE: F3 --></li>
   </ul>
   <p>O Garmin tem seu próprio aviso de privacidade: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</p>
@@ -141,7 +144,7 @@
     <li><b>Garmin</b> (EUA): somente se você conectar sua conta.</li>
     <li><b>Mapbox</b> (EUA): mapas e telemetria.</li>
   </ul>
-  <p>Não usamos análise própria, publicidade, rastreamento nem serviços de relatórios de falhas de terceiros, e não vendemos seus dados.</p>
+  <p>Além da telemetria do Mapbox descrita acima, não usamos análise, publicidade, rastreamento nem serviços de relatórios de falhas de terceiros, e não vendemos seus dados.</p>
 
   <h2 id="conservacion">Conservação e exclusão</h2>
   <ul>
@@ -152,7 +155,7 @@
   </ul>
   <p><b>Como excluir sua conta:</b> no app, entre no seu Perfil da Comunidade e escolha «Excluir minha conta da Comunidade». São apagados suas atividades, comentários, curtidas, seguimentos, dados de saúde, provas, planos, conversas e mensagens (as diretas, para ambas as partes), participações em equipes, bloqueios, sessões, identificadores de notificação e foto. O Garmin também é desconectado e os dados dele são apagados.<!-- DEPENDE: F3 --></p>
   <p><b>Permanecem:</b> as provas publicadas no calendário (sem autor) e os e-mails de moderação já enviados.</p>
-  <p><b>No seu iPhone:</b> desinstalar o app apaga o que está armazenado no telefone; isso não exclui sua conta da Comunidade, por isso exclua-a antes pelo app. Se você conectou o Garmin, desconecte-o antes. Você pode retirar o acesso ao Apple Saúde em Ajustes &rarr; Saúde &rarr; Acesso a Dados e Dispositivos &rarr; TeamRun.</p>
+  <p><b>No seu iPhone:</b> desinstalar o app apaga o que está armazenado no telefone; isso não exclui sua conta da Comunidade, por isso exclua-a antes pelo app. Se você conectou o Garmin, desconecte-o antes. Você pode retirar o acesso ao Apple Saúde em Ajustes &rarr; Privacidade e Segurança &rarr; Saúde &rarr; TeamRun.</p>
 
   <h2 id="derechos">Seus direitos</h2>
   <p>No Chile, a Lei 21.719 (em vigor desde 1º de dezembro de 2026) garante a você o direito de acesso, retificação, eliminação, oposição, portabilidade e bloqueio dos seus dados. Para exercê-los, escreva para <a href="mailto:contacto@multiapps.cl">contacto@multiapps.cl</a>. Você também pode apresentar reclamação à Agência de Proteção de Dados Pessoais do Chile (Agencia de Protección de Datos Personales).</p>
