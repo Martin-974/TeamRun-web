@@ -64,7 +64,7 @@
     <li>There are team chats and direct chats. Direct chats are only possible between people on the same team or who follow each other. Blocking someone cuts off access.</li>
     <li>Messages (up to 2,000 characters) are stored on our server <b>without end-to-end encryption</b>. They travel encrypted (HTTPS).</li>
     <li>Someone who joins a team only sees messages from the moment they joined.</li>
-    <li>If you delete a message, it is no longer shown and its text is removed from the server.<!-- DEPENDE: F1 --></li>
+    <li>If you delete a message, it is no longer shown and its text is removed from the server.</li>
     <li>We also store which messages have been read and which conversations you have muted.</li>
     <li>There is a profanity filter when sending, and you can report messages.</li>
   </ul>
@@ -78,7 +78,7 @@
     <li><b>“Share my workouts”:</b> your coach sees your activities (without the route), how you are completing the plans, your weekly load and your races, including your notes.</li>
     <li><b>“Also share my health”</b> (requires the previous one): the app uploads a daily summary of the last 14 days, at most every 6 hours: sleep (minutes and score), HRV, resting heart rate, recovery and Body Battery. It may come from Apple Health or Garmin. Your coach sees it.</li>
   </ul>
-  <p>The health summary is stored per person and is seen by the coach of each team where you have turned on health sharing. If you withdraw it in all teams, it is deleted. It is kept for 60 days at most.<!-- DEPENDE: F2 --></p>
+  <p>The health summary is stored per person and is seen by the coach of each team where you have turned on health sharing. If you withdraw it in all teams, it is deleted. Anything older than 60 days is deleted automatically every day.</p>
   <p>Plans your coach assigns to you are seen by the coach and you. They are deleted when they are removed, when you leave the team (you lose its plans) or when you delete your account. Your messages in the team chat remain after you leave.</p>
 
   <h2 id="carreras">Races and calendar</h2>
@@ -91,7 +91,7 @@
     <li><b>“Read plan with AI”:</b> the photos (up to 3) or the text of the plan that you upload are sent to Anthropic to bring it into the app. Our server stores neither the photo nor the text. Your purchase is verified with Apple's signed receipt. If you prefer that it not leave your iPhone, use “Read without AI”.</li>
     <li><b>Your coach's AI plan</b> (requires the coach to have Premium):
       <ul>
-        <li><b>Always sent:</b> the coach's goal and notes, the dates, your disciplines and your races (without your notes). The coach's notes are free text written by the coach, and the app asks the coach not to include the athlete's health data.<!-- DEPENDE: F4 --></li>
+        <li><b>Always sent:</b> the coach's goal and notes, the dates, your disciplines and your races (without your notes). The coach's notes are free text written by the coach, and the app asks the coach not to include the athlete's health data.</li>
         <li><b>Only if you turn on “Allow my data to be used with AI”</b> (off by default, asks for confirmation and you can withdraw it instantly in Settings): your activities from 8 weeks (date without time, type, kilometers, minutes, pace, average heart rate and elevation gain; no name or route) and, if you also share your health, up to 21 days of your health summary.</li>
         <li>Without that permission, nothing about your activities or your health is sent.</li>
       </ul>
@@ -120,7 +120,7 @@
     <li>It is not used to train AI, and AI requests and responses are not stored.</li>
     <li><b>Disconnecting:</b> deletes the data from the server and the iPhone and revokes access in Garmin.</li>
     <li><b>Revoking from Garmin:</b> if you remove TeamRun's access in your Garmin account, Garmin notifies us and the server deletes your access keys and all your Garmin data. On your iPhone it is deleted at the next sync.</li>
-    <li>Deleting your Community account also disconnects Garmin and deletes its data.<!-- DEPENDE: F3 --></li>
+    <li>Deleting your Community account also disconnects Garmin and deletes its data.</li>
   </ul>
   <p>Garmin has its own privacy notice: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</p>
 
@@ -149,11 +149,11 @@
   <h2 id="conservacion">Retention and deletion</h2>
   <ul>
     <li><b>Posts, messages, plans and races:</b> until you delete them or delete your account.</li>
-    <li><b>Shared health summary:</b> 60 days at most.<!-- DEPENDE: F2 --></li>
+    <li><b>Shared health summary:</b> 60 days; a daily cleanup deletes anything older.</li>
     <li><b>Garmin data:</b> on the server, until delivered or 30 days; on the iPhone, up to 90 days.</li>
     <li><b>Sessions:</b> 180 days.</li>
   </ul>
-  <p><b>How to delete your account:</b> in the app, go to your Community Profile and choose “Delete my Community account”. This deletes your activities, comments, likes, follows, health data, races, plans, conversations and messages (direct ones, for both parties), team memberships, blocks, sessions, notification identifiers and photo. It also disconnects Garmin and deletes its data.<!-- DEPENDE: F3 --></p>
+  <p><b>How to delete your account:</b> in the app, go to your Community Profile and choose “Delete my Community account”. This deletes your activities, comments, likes, follows, health data, races, plans, conversations and messages (direct ones, for both parties), team memberships, blocks, sessions, notification identifiers and photo. It also disconnects Garmin and deletes its data.</p>
   <p><b>What remains:</b> races published in the calendar (with no author) and moderation emails already sent.</p>
   <p><b>On your iPhone:</b> uninstalling the app deletes what is stored on the phone; it does not delete your Community account, so delete it from the app first. If you connected Garmin, disconnect it first. You can withdraw access to Apple Health in Settings &rarr; Privacy &amp; Security &rarr; Health &rarr; TeamRun.</p>
 

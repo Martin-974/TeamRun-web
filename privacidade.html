@@ -64,7 +64,7 @@
     <li>Há chats de equipe e diretos. Os diretos só são possíveis entre pessoas da mesma equipe ou que se seguem mutuamente. Um bloqueio corta o acesso.</li>
     <li>As mensagens (até 2.000 caracteres) são armazenadas no nosso servidor <b>sem criptografia de ponta a ponta</b>. Elas trafegam criptografadas (HTTPS).</li>
     <li>Quem entra em uma equipe só vê as mensagens a partir da sua entrada.</li>
-    <li>Se você apagar uma mensagem, ela deixa de aparecer e o texto é eliminado do servidor.<!-- DEPENDE: F1 --></li>
+    <li>Se você apagar uma mensagem, ela deixa de aparecer e o texto é eliminado do servidor.</li>
     <li>Também são armazenadas as informações de leitura e as conversas silenciadas.</li>
     <li>Há um filtro de palavrões no envio e você pode denunciar mensagens.</li>
   </ul>
@@ -78,7 +78,7 @@
     <li><b>«Compartilhar meus treinos»:</b> seu coach vê suas atividades (sem a rota), seu cumprimento dos planos, sua carga semanal e suas provas, incluindo suas observações.</li>
     <li><b>«Compartilhar também minha saúde»</b> (exige a anterior): o app envia um resumo diário dos últimos 14 dias, no máximo a cada 6 horas: sono (minutos e pontuação), VFC, frequência cardíaca em repouso, recuperação e Body Battery. Pode vir do Apple Saúde ou do Garmin. Seu coach vê.</li>
   </ul>
-  <p>O resumo de saúde é armazenado por pessoa e visto pelo coach de cada equipe em que você ativou o compartilhamento da saúde. Se você retirar em todas as equipes, ele é apagado. É mantido por no máximo 60 dias.<!-- DEPENDE: F2 --></p>
+  <p>O resumo de saúde é armazenado por pessoa e visto pelo coach de cada equipe em que você ativou o compartilhamento da saúde. Se você retirar em todas as equipes, ele é apagado. Todos os dias é apagado automaticamente o que tiver mais de 60 dias.</p>
   <p>Os planos que o coach atribui a você são vistos pelo coach e por você. São apagados quando removidos, quando você sai da equipe (perde os planos dela) ou quando exclui a conta. Suas mensagens no chat da equipe permanecem depois que você sai.</p>
 
   <h2 id="carreras">Provas e calendário</h2>
@@ -91,7 +91,7 @@
     <li><b>«Ler plano com IA»:</b> as fotos (até 3) ou o texto do plano que você envia são mandados à Anthropic para passar o plano para o app. Nosso servidor não armazena a foto nem o texto. Sua compra é verificada com o comprovante assinado da Apple. Se você preferir que nada saia do seu iPhone, use «Ler sem IA».</li>
     <li><b>Plano com IA do seu coach</b> (exige Premium do coach):
       <ul>
-        <li><b>Sempre são enviados:</b> o objetivo e as observações do coach, as datas, suas modalidades e suas provas (sem as suas observações). As observações do coach são texto livre escrito pelo coach, e o app pede que ele não inclua dados de saúde do atleta.<!-- DEPENDE: F4 --></li>
+        <li><b>Sempre são enviados:</b> o objetivo e as observações do coach, as datas, suas modalidades e suas provas (sem as suas observações). As observações do coach são texto livre escrito pelo coach, e o app pede que ele não inclua dados de saúde do atleta.</li>
         <li><b>Somente se você ativar «Permitir usar meus dados com IA»</b> (desativado por padrão, pede confirmação e pode ser retirado na hora em Ajustes): suas atividades de 8 semanas (data sem hora, tipo, quilômetros, minutos, ritmo, frequência cardíaca média e desnível; sem nome nem rota) e, se você também compartilhar sua saúde, até 21 dias do seu resumo de saúde.</li>
         <li>Sem essa permissão, nada das suas atividades nem da sua saúde é enviado.</li>
       </ul>
@@ -120,7 +120,7 @@
     <li>Não são usados para treinar IA, e as solicitações e respostas da IA não são armazenadas.</li>
     <li><b>Desconectar:</b> apaga os dados do servidor e do iPhone e revoga o acesso no Garmin.</li>
     <li><b>Revogar pelo Garmin:</b> se você remover o acesso do TeamRun na sua conta do Garmin, o Garmin nos avisa e o servidor apaga suas chaves de acesso e todos os seus dados do Garmin. No seu iPhone, eles são apagados na sincronização seguinte.</li>
-    <li>Ao excluir sua conta da Comunidade, o Garmin também é desconectado e os dados dele são apagados.<!-- DEPENDE: F3 --></li>
+    <li>Ao excluir sua conta da Comunidade, o Garmin também é desconectado e os dados dele são apagados.</li>
   </ul>
   <p>O Garmin tem seu próprio aviso de privacidade: <a href="https://www.garmin.com/privacy/connect">https://www.garmin.com/privacy/connect</a>.</p>
 
@@ -149,11 +149,11 @@
   <h2 id="conservacion">Conservação e exclusão</h2>
   <ul>
     <li><b>Publicações, mensagens, planos e provas:</b> até que você os apague ou exclua sua conta.</li>
-    <li><b>Resumo de saúde compartilhado:</b> no máximo 60 dias.<!-- DEPENDE: F2 --></li>
+    <li><b>Resumo de saúde compartilhado:</b> 60 dias; uma limpeza diária apaga o mais antigo.</li>
     <li><b>Dados do Garmin:</b> no servidor, até a entrega ou 30 dias; no iPhone, até 90 dias.</li>
     <li><b>Sessões:</b> 180 dias.</li>
   </ul>
-  <p><b>Como excluir sua conta:</b> no app, entre no seu Perfil da Comunidade e escolha «Excluir minha conta da Comunidade». São apagados suas atividades, comentários, curtidas, seguimentos, dados de saúde, provas, planos, conversas e mensagens (as diretas, para ambas as partes), participações em equipes, bloqueios, sessões, identificadores de notificação e foto. O Garmin também é desconectado e os dados dele são apagados.<!-- DEPENDE: F3 --></p>
+  <p><b>Como excluir sua conta:</b> no app, entre no seu Perfil da Comunidade e escolha «Excluir minha conta da Comunidade». São apagados suas atividades, comentários, curtidas, seguimentos, dados de saúde, provas, planos, conversas e mensagens (as diretas, para ambas as partes), participações em equipes, bloqueios, sessões, identificadores de notificação e foto. O Garmin também é desconectado e os dados dele são apagados.</p>
   <p><b>Permanecem:</b> as provas publicadas no calendário (sem autor) e os e-mails de moderação já enviados.</p>
   <p><b>No seu iPhone:</b> desinstalar o app apaga o que está armazenado no telefone; isso não exclui sua conta da Comunidade, por isso exclua-a antes pelo app. Se você conectou o Garmin, desconecte-o antes. Você pode retirar o acesso ao Apple Saúde em Ajustes &rarr; Privacidade e Segurança &rarr; Saúde &rarr; TeamRun.</p>
 
